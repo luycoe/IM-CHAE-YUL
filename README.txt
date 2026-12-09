@@ -1,0 +1,1 @@
+V3: index.html 실행 또는 전체 파일 GitHub Pages 업로드. 파도 영상은 Wikimedia Commons 외부 WebM 연결로 인터넷 필요. 영상 재생 실패 시 전환을 생략합니다. 영상 출처: https://commons.wikimedia.org/wiki/File:Overhead_view_of_waves_on_the_shore.webm (The Nature Box, CC BY 3.0). 자기소개 이미지는 AI 생성 콘셉트 아트입니다.
